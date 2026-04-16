@@ -1,11 +1,16 @@
 import React from "react";
-import Brokerage from "./Brokerage";
 import Hero from "./Hero";
-function Pricing() {
-    return (  <>
-    <Hero />
-    <Brokerage/>
-    </> );
+import Brokerage from "./Brokerage";
+import Createaccount from "../Createaccount";
+
+function PricingPage() {
+  return (
+    <>
+      <Hero />
+      <Createaccount />
+      <Brokerage />
+    </>
+  );
 }
 
-export default Pricing;
+export default PricingPage;
